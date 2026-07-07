@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Work+Sans:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Libre Caslon Text", "Noto Sans KR", "Pretendard", "Malgun Gothic", serif;
+  --font-sans: "Work Sans", "Noto Sans KR", "Pretendard", "Malgun Gothic", sans-serif;
+  --font-body: "Work Sans", "Noto Sans KR", "Pretendard", "Malgun Gothic", sans-serif;
+
+  --color-surface: #fff8f4;
+  --color-surface-dim: #efd6bc;
+  --color-surface-bright: #fff8f4;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #fff1e5;
+  --color-surface-container: #ffebd6;
+  --color-surface-container-high: #fde4ca;
+  --color-surface-container-highest: #f7dec4;
+  --color-on-surface: #261909;
+  --color-on-surface-variant: #5a4139;
+  --color-inverse-surface: #3c2e1c;
+  --color-inverse-on-surface: #ffeede;
+  --color-outline: #8e7067;
+  --color-outline-variant: #e2bfb4;
+  --color-surface-tint: #ad3300;
+  --color-primary: #a93200;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #d1430a;
+  --color-on-primary-container: #fffbff;
+  --color-inverse-primary: #ffb59e;
+  --color-secondary: #845240;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #ffbda6;
+  --color-on-secondary-container: #7a4a38;
+  --color-tertiary: #79551d;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #956d33;
+  --color-on-tertiary-container: #fffbff;
+  --color-error: #ba1a1a;
+  --color-on-error: #ffffff;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
+  --color-primary-fixed: #ffdbd0;
+  --color-primary-fixed-dim: #ffb59e;
+  --color-on-primary-fixed: #3a0b00;
+  --color-on-primary-fixed-variant: #842500;
+  --color-secondary-fixed: #ffdbcf;
+  --color-secondary-fixed-dim: #f9b7a1;
+  --color-on-secondary-fixed: #331104;
+  --color-on-secondary-fixed-variant: #683b2a;
+  --color-tertiary-fixed: #ffddb3;
+  --color-tertiary-fixed-dim: #efbe7c;
+  --color-on-tertiary-fixed: #291800;
+  --color-on-tertiary-fixed-variant: #614007;
+  --color-background: #fff8f4;
+  --color-on-background: #261909;
+  --color-surface-variant: #f7dec4;
+  --color-deep-brown: #331104;
+
+  --spacing-margin-mobile: 20px;
+  --spacing-gutter: 24px;
+  --spacing-margin-desktop: 64px;
+  --spacing-base: 8px;
+  --spacing-container-max: 1280px;
+  --spacing-section-gap: 120px;
+}
+
+@layer base {
+  body {
+    background-color: #fff8f4;
+    color: #261909;
+    font-family: "Work Sans", "Noto Sans KR", "Pretendard", "Malgun Gothic", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.custom-scroll::-webkit-scrollbar {
+  height: 4px;
+  width: 4px;
+}
+.custom-scroll::-webkit-scrollbar-track {
+  background: #fff1e5;
+}
+.custom-scroll::-webkit-scrollbar-thumb {
+  background: #c89b5c;
+  border-radius: 2px;
+}
